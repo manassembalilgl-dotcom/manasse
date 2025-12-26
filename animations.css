@@ -1,0 +1,61 @@
+/* ÉCRAN NOIR */
+.netflix-intro {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+
+    perspective: 900px; /* CLÉ DU PROBLÈME */
+}
+
+/* LETTRE N */
+.netflix-n {
+    font-size: 150px;
+    font-weight: 900;
+    color: #e50914;
+    transform-style: preserve-3d;
+    transform: translateZ(-400px) scale(0.6);
+    opacity: 0;
+
+    animation: netflix3D 3.5s ease forwards;
+}
+
+/* ANIMATION 3D */
+@keyframes netflix3D {
+    0% {
+        opacity: 0;
+        transform: translateZ(-400px) scale(0.6);
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    60% {
+        transform: translateZ(120px) scale(1.2);
+        text-shadow:
+            0 0 30px rgba(229,9,20,0.8),
+            0 0 60px rgba(229,9,20,0.6);
+    }
+
+    100% {
+        transform: translateZ(0) scale(1);
+    }
+}
+
+/* DISPARITION ÉCRAN */
+.netflix-intro {
+    animation: introFade 4.5s forwards;
+}
+
+@keyframes introFade {
+    0% { opacity: 1; }
+    85% { opacity: 1; }
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}

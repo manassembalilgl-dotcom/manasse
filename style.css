@@ -1,0 +1,494 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background: linear-gradient(135deg, #0b0f14, #141c26, #1f2a38);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #e50914; /* Netflix Red */
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #e50914;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px;
+}
+main {
+    padding-top: 120px;
+}
+
+main section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+main h1 {
+    font-size: 46px;
+    color: #e50914;
+    margin-bottom: 30px;
+}
+
+main h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 60px;
+}
+.cta-button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #b20710;
+    transform: scale(1.08);
+}
+
+.fun-button {
+    display: inline-flex;
+    align-items:end ;
+    gap: 10px;
+    padding: 1rem 2rem;
+    background: linear-gradient(45deg, #e50914, #ff6b6b);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.fun-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(229, 9, 20, 0.3);
+}
+
+.emoji {
+    font-size: 1.5rem;
+    animation: bounce 2s infinite;
+}
+
+
+/* =========================
+   SECTION DÉDICACE (AMÉLIORÉE)
+========================= */
+.dedicace-section {
+    background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    padding: 90px 20px;
+    margin: 100px auto;
+    max-width: 1100px;
+    border-radius: 22px;
+}
+
+.dedicace-content {
+    text-align: center;
+}
+
+.dedicace-content h1 {
+    color: #e50914;
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.dedicace-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto 55px auto;
+}
+
+/* ================= HEADERS ================= */
+.page-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    color: #e50914;
+    margin-bottom: 10px;
+}
+
+.ai-notice {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* ================= SECTIONS ================= */
+section {
+    margin-bottom: 80px;
+}
+
+/* ================= ACCUEIL ================= */
+.cta-button {
+    padding: 15px 40px;
+    border-radius: 40px;
+    border: none;
+    font-weight: bold;
+    background: linear-gradient(45deg, #e50914, #ff3c3c);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.5);
+}
+
+/* ================= SOUVENIRS ================= */
+.memory-card {
+    display:flex ;
+    gap: 30px;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.memory-card.reverse {
+    flex-direction: row-reverse;
+}
+
+.memory-card img {
+    width: 320px;
+    border-radius: 15px;
+    object-fit: cover;
+    
+}
+
+.memory-text p {
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+/*iinininnni*/
+/* ================= GALERIE PHOTOS ================= */
+.photo-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.photo-card {
+    display: flex;
+    align-items: center; /* aligne le texte en haut de l'image */
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+.photo-card img {
+    width: 300px; /* taille fixe pour toutes les images */
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.photo-caption {
+    flex: 1; /* prend tout l'espace restant pour le texte */
+    color: rgba(255, 255, 255, 0.8); 
+    text-align: center;
+}
+
+.photo-caption h4 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.photo-caption p {
+    font-size: 1em;
+    line-height: 1.5em;
+    color:rgb(255, 255, 255);
+}
+/* ================= VIDEO ================= */
+.video-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 20px;
+}
+
+.video-container video {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .memory-card,
+    .memory-card.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+
+/* STYLES POUR LA SECTION CREATEUR */
+.createur {
+    padding: 60px 20px;
+    background: #f8f9fa;
+    text-align: center;
+}
+
+.createur h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+.createur h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #3498db;
+}
+
+/* CONTENEUR DES MEMBRES */
+.createur .membre {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    margin: 20px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: visible;
+}
+
+.createur .membre:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* PHOTO DU MEMBRE */
+.createur .membre img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f1f1f1;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.createur .membre:hover img {
+    border-color: #3498db;
+}
+
+/* NOM ET TITRE */
+.createur .membre h3 {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin: 10px 0 5px;
+}
+
+.createur .membre p {
+    color: #7f8c8d;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+/* CONTENEUR DES RÉSEAUX SOCIAUX */
+.createur .reseaux-sociaux {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    height: 50px;
+    position: relative;
+}
+
+/* STYLES DES ICÔNES */
+.createur .reseaux-sociaux a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transform: all 0.3s ease; /* CACHÉ EN BAS PAR DÉFAUT */
+    opacity: 1; /* INVISIBLE PAR DÉFAUT */
+    visibility: visible;
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ANIMATION AU SURVOL DE LA CARTE */
+.createur .membre:hover .reseaux-sociaux a {
+    transform: translateY(0); /* REMONTE */
+    opacity: 1; /* DEVIENT VISIBLE */
+}
+
+/* DÉLAIS POUR CHAQUE ICÔNE (EFFET CASCADE) */
+.createur .membre:hover .reseaux-sociaux a:nth-child(1) {
+    transition-delay: 0.1s;
+}
+.createur .membre:hover .reseaux-sociaux a:nth-child(2) {
+    transition-delay: 0.2s;
+}
+.createur .membre:hover .reseaux-sociaux a:nth-child(3) {
+    transition-delay: 0.3s;
+}
+
+/* COULEURS DES ICÔNES */
+.createur .reseaux-sociaux .facebook {
+    background: linear-gradient(45deg, #3b5998, #8b9dc3);
+}
+.createur .reseaux-sociaux .twitter {
+    background: linear-gradient(45deg, #1da1f2, #a6d9f5);
+}
+.createur .reseaux-sociaux .whatsapp {
+    background: linear-gradient(45deg, #25D366, #128C7E);
+}
+
+/* EFFET AU SURVOL DE CHAQUE ICÔNE */
+.createur .reseaux-sociaux a:hover {
+    transform: scale(1.15) !important;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ICÔNES FONTAWESOME */
+.createur .reseaux-sociaux i {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.createur .reseaux-sociaux a:hover i {
+    transform: scale(1.2);
+}
+
+/* MASQUER LE TEXTE "LIEN" DANS LES LIENS */
+.createur .reseaux-sociaux a {
+    font-size: 0; /* Cache le texte */
+}
+
+.createur .reseaux-sociaux a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.createur .reseaux-sociaux a:hover::before {
+    opacity: 1;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .createur {
+        padding: 40px 15px;
+    }
+    
+    .createur h1 {
+        font-size: 2rem;
+    }
+    
+    .createur .membre {
+        width: 280px;
+        margin: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .createur .membre {
+        width: 100%;
+        max-width: 300px;
+        margin: 15px auto;
+    }
+}
+
+
+/* Dans votre fichier style.css, ajoutez : */
+.createur .reseaux-sociaux .instagram {
+    background: linear-gradient(45deg, #405DE6, #5B51D8, #833AB4, #C13584, #E1306C, #FD1D1D, #F56040, #F77737, #FCAF45, #FFDC80);
+}
+
+/* Ou version simple (dégradé violet-rose) */
+.createur .reseaux-sociaux .instagram {
+    background: linear-gradient(45deg, #833AB4, #C13584, #E1306C);
+}
+
+/* Ou couleur unie */
+.createur .reseaux-sociaux .instagram {
+    background: #E1306C; /* Rose Instagram */
+}
